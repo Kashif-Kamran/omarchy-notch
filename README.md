@@ -1,5 +1,7 @@
 # Notch for Omarchy
 
+> Part of [Frost for Omarchy](https://github.com/Kashif-Kamran/omarchy-frost), which installs the theme, notch, notifications and lock screen in one go.
+
 ![Notch over the Frost theme](screenshots/desktop.webp)
 
 A Dynamic-Island style bar for [Omarchy](https://omarchy.org): a small pill at the top of
