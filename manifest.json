@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "kashif.notch",
+  "name": "Notch",
+  "version": "1.0.0",
+  "author": "kashif",
+  "description": "Dynamic-Island style bar: notch with launcher, menus, control centre, OSD and notification banners, plus a SUPER+A side panel with batteries, system stats, Claude limits and grouped notifications",
+  "kinds": [
+    "bar"
+  ],
+  "entryPoints": {
+    "bar": "Notch.qml"
+  }
+}
