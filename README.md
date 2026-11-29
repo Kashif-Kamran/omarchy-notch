@@ -1,8 +1,8 @@
 # Notch for Omarchy
 
-> Part of [Frost for Omarchy](https://github.com/Kashif-Kamran/omarchy-frost), which installs the theme, notch, notifications and lock screen in one go.
+> Part of [Graphite Glass for Omarchy](https://github.com/Kashif-Kamran/omarchy-graphite-glass), which installs the theme, notch, notifications and lock screen in one go.
 
-![Notch over the Frost theme](screenshots/desktop.webp)
+![Notch over the Graphite Glass theme](screenshots/desktop.webp)
 
 A Dynamic-Island style bar for [Omarchy](https://omarchy.org): a small pill at the top of
 the screen that grows on hover, unfolds into a launcher, menus and a control centre, shows
@@ -33,7 +33,7 @@ the right.
 | **System menu (`SUPER + ESCAPE`)** | **Side panel (`SUPER + A`)** |
 | ![System menu](screenshots/system.webp) | ![Side panel](screenshots/side.webp) |
 
-Shown with the [Frost theme](https://github.com/Kashif-Kamran/omarchy-frost-theme).
+Shown with the [Graphite Glass theme](https://github.com/Kashif-Kamran/omarchy-graphite-glass-theme).
 
 ## Install
 
